@@ -1,0 +1,7 @@
+s="aaaabbbc"
+def helper(s):
+    for char in s:
+        if s.count(char)==1:
+            return char
+    return "no character"
+print(helper(s))
